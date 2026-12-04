@@ -1,0 +1,44 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local Python and Jupyter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated data, media and model weights
+data/
+datasets/
+runs/
+checkpoints/
+flow_env.py
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+
+# Local instructor materials and previous versions
+instructor/
+instructor_validation/
+_старые_версии/
+*_solution.ipynb
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz

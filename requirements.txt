@@ -1,0 +1,9 @@
+# Python 3.12
+jupyterlab>=4,<5
+matplotlib>=3.9,<4
+numpy>=1.26,<3
+torch>=2.2,<3
+
+# Семинары 3 и 4
+gymnasium[atari,classic-control,mujoco]>=1.2,<2
+ale-py>=0.11
